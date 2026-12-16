@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Do LLM agents respond to stakes? A stake-response test for strategic network agents"
+abstract: >-
+  Code and data for the LLM stake-response result of the EPISTEMIC ERC Consolidator Grant proposal.
+  LLM agents report a cell's load under goal bonuses and quadratic stakes; the test checks whether their
+  goal-driven shading falls as 1/lambda and whether two stakes recover their private belief.
+type: software
+authors:
+  - family-names: Chergui
+    given-names: Hatim
+    orcid: "https://orcid.org/0000-0003-1061-7349"
+    affiliation: "i2CAT Foundation, Barcelona, Spain"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/hatimchergui/epistemic-stake-response"
+keywords:
+  - strategic communication
+  - large language models
+  - O-RAN
+  - identifiability
+  - scoring rules

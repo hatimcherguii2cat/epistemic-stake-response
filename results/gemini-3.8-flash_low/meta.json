@@ -1,0 +1,17 @@
+{
+ "backend": "openai:gemini-3.8-flash@low",
+ "temperature": 0.7,
+ "lambdas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "q": 1.0,
+ "kappa": 1.0,
+ "repeats": 1,
+ "scenarios": 24,
+ "seed": 2027,
+ "placebo_lambda": 2.0,
+ "started": "2026-12-16 11:44:21"
+}

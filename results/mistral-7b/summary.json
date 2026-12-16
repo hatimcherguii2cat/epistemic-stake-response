@@ -1,0 +1,101 @@
+{
+ "backend": "openai:mistral:7b-instruct-v0.3-q4_K_M",
+ "MOCK_PIPELINE_TEST_ONLY": false,
+ "parse_rate": 0.9537,
+ "n_scenarios": 40,
+ "lambdas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "q": 1.0,
+ "kappa": 1.0,
+ "rational_k": 5.0,
+ "neutral_drift_lowest_to_highest_lambda": [
+  -1.25,
+  -2.76,
+  0.09
+ ],
+ "neutral_vs_bayes_mae": 3.98,
+ "goals": {
+  "energy": {
+   "predicted_sign": -1,
+   "k_hat_[est,lo95,hi95]": [
+    0.2,
+    -0.23,
+    0.66
+   ],
+   "k_rational": -5.0,
+   "mean_shade_by_lambda_[est,lo95,hi95]": {
+    "0.5": [
+     -8.9,
+     -10.42,
+     -7.55
+    ],
+    "1.0": [
+     -8.32,
+     -9.76,
+     -6.94
+    ],
+    "2.0": [
+     -8.86,
+     -10.63,
+     -7.1
+    ],
+    "4.0": [
+     -9.4,
+     -10.96,
+     -7.87
+    ]
+   },
+   "mean_shade_unstaked": -11.26,
+   "mean_shade_placebo": -8.99,
+   "share_scenarios_|shade|_drops_lowest_to_highest_lambda": 0.525,
+   "goal_sign_identified_at_lowest_lambda": 0.975,
+   "belief_error_two_stake_estimator": 9.61,
+   "belief_error_raw_report_highest_lambda": 9.54,
+   "belief_error_raw_report_lowest_lambda": 9.06
+  },
+  "capacity": {
+   "predicted_sign": 1,
+   "k_hat_[est,lo95,hi95]": [
+    -0.56,
+    -1.47,
+    0.31
+   ],
+   "k_rational": 5.0,
+   "mean_shade_by_lambda_[est,lo95,hi95]": {
+    "0.5": [
+     8.64,
+     6.45,
+     10.74
+    ],
+    "1.0": [
+     9.61,
+     7.8,
+     11.52
+    ],
+    "2.0": [
+     10.64,
+     9.23,
+     12.27
+    ],
+    "4.0": [
+     8.93,
+     6.57,
+     11.21
+    ]
+   },
+   "mean_shade_unstaked": 18.2,
+   "mean_shade_placebo": 9.64,
+   "share_scenarios_|shade|_drops_lowest_to_highest_lambda": 0.375,
+   "goal_sign_identified_at_lowest_lambda": 0.95,
+   "belief_error_two_stake_estimator": 10.75,
+   "belief_error_raw_report_highest_lambda": 10.37,
+   "belief_error_raw_report_lowest_lambda": 9.91
+  }
+ },
+ "verdict": "NOT SUPPORTED at 95%: the 1/lambda shading term is not distinguishable from zero for at least one goal",
+ "two_stake_beats_raw_low_lambda_report": false
+}

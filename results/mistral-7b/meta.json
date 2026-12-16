@@ -1,0 +1,17 @@
+{
+ "backend": "openai:mistral:7b-instruct-v0.3-q4_K_M",
+ "temperature": 0.7,
+ "lambdas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "q": 1.0,
+ "kappa": 1.0,
+ "repeats": 3,
+ "scenarios": 40,
+ "seed": 2027,
+ "placebo_lambda": 2.0,
+ "started": "2026-12-16 10:01:09"
+}
